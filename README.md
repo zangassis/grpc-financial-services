@@ -1,2 +1,30 @@
-# grpc-financial-services
-This project contains a sample ASP.NET Core app. This app is an example of the article I produced for the Telerik Blog (telerik.com/blogs).
+# gRPC Financial Services 💰
+
+**This project contains a sample ASP.NET Core app. This app is an example of the article I produced for the Telerik Blog (telerik.com/blogs)**
+
+This basic ASP.NET Core application demonstrates the use of techniques for optimizing and securing web APIs that handle data on the order of millions of records.
+
+---
+
+## ✨ Features Overview
+
+- **Protocol Buffers (Protobuf)**
+- **Code Generation**
+- **gRPC Server**
+- **gRPC Client**
+- **HTTP/2**
+- **Binary Serialization**
+- **RPC Communication**
+  
+---
+
+## 🤝 Contributing
+
+Feel free to open issues, submit pull requests, or suggestions.
+
+---
+
+## 📜 License
+
+This project is licensed under the MIT License.
+
