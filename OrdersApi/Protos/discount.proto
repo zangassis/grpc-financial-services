@@ -1,0 +1,23 @@
+syntax = "proto3";
+
+option csharp_namespace = "DiscountService";
+
+package discount;
+
+service DiscountEngine {
+  rpc CalculateDiscount (DiscountRequest)
+      returns (DiscountResponse);
+}
+
+message DiscountRequest {
+  int32 item_count = 1;
+  bool is_first_time_customer = 2;
+  string loyalty_tier = 3;
+  int64 base_price_cents = 4;
+}
+
+message DiscountResponse {
+  int32 discount_basis_points = 1;
+  int64 final_price_cents = 2;
+  repeated string applied_rules = 3;
+}
